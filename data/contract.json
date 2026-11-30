@@ -16,7 +16,21 @@
         "text-to-dialogue-v3": {
           "dialogue": {
             "type": "array",
-            "required": true
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "required": true
+                },
+                "voice": {
+                  "type": "string",
+                  "required": true
+                }
+              }
+            },
+            "required": true,
+            "min_items": 1
           },
           "callback_url": {
             "type": "string"
